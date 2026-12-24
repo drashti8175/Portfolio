@@ -65,9 +65,9 @@ const PROJECTS = [
     live: null,
   },
   {
-    name: 'MediCore', tag: 'Full Stack · Sem-4', cat: 'Full Stack', color: '#60a5fa', icon: '🏥',
-    desc: 'Full-stack clinic management system with role-based access, JWT auth, real-time queue via Socket.IO, and analytics dashboards for revenue and appointments.',
-    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Socket.IO', 'JWT'],
+    name: 'MediCore — Clinic Management System', tag: 'Full Stack · Sem-4', cat: 'Full Stack', color: '#60a5fa', icon: '🏥',
+    desc: 'Clinic management system for patient registration, appointments and doctor management, with role-based access, JWT authentication, a real-time queue via Socket.IO, and revenue and appointment analytics.',
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Socket.IO', 'JWT', 'HTML', 'CSS', 'JavaScript'],
     github: 'https://github.com/drashti8175/FINAL_SGP__PROJECT',
     live: null,
   },
@@ -93,13 +93,6 @@ const PROJECTS = [
     live: null,
   },
   {
-    name: 'Clinic Management System', tag: 'Full Stack · HTML/CSS/JS', cat: 'Full Stack', color: '#f97316', icon: '🏥',
-    desc: 'Frontend clinic management interface built with HTML, CSS, and JavaScript. Covers patient registration, appointment scheduling, and doctor management with a clean responsive UI.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
-    github: 'https://github.com/drashti8175/Clinic-Management',
-    live: null,
-  },
-  {
     name: '100 Days 100 Web Projects', tag: 'Web · Challenge · In Progress', cat: 'Full Stack', color: '#a78bfa', icon: '💻',
     desc: '100 mini web projects from basic to intermediate level — covering DOM manipulation, CSS animations, API integrations, games, and UI components. A daily coding challenge series.',
     tech: ['HTML', 'CSS', 'JavaScript'],
@@ -109,7 +102,7 @@ const PROJECTS = [
 ];
 
 const STATS = [
-  { value: '13+',  label: 'Projects Built' },
+  { value: '12',   label: 'Projects Built' },
   { value: '5',    label: 'Live Deployments' },
   { value: '7.43', label: 'SGPA' },
   { value: '1st',  label: 'Lifelong Learner' },
@@ -324,7 +317,7 @@ export default function Home() {
         <motion.div className="sec-header" {...fadeUp()}>
           <div className="sec-tag">Work Showcase</div>
           <h2 className="sec-title">All <span>Projects</span></h2>
-          <p className="sec-sub">13 projects — AI/ML, Data Science, Full Stack, and deployed applications.</p>
+          <p className="sec-sub">12 projects — AI/ML, Data Science, Full Stack, and deployed applications.</p>
         </motion.div>
         <div className="proj-filters">
           {['All','AI/ML','Full Stack'].map(cat => (

@@ -47,7 +47,6 @@
 | MediCore | Full Stack | 🔧 In Progress |
 | ShopStack | Full Stack | 🔧 In Progress |
 | SpaceX Falcon 9 Capstone | ML · Data Science | 🔧 In Progress |
-| Clinic Management System | Full Stack | 🔧 In Progress |
 | 100 Days 100 Web Projects | Web Challenge | 🔧 In Progress |
 | Student Portfolio | Full Stack | 🔧 In Progress |
 
