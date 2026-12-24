@@ -51,10 +51,10 @@ const PROJECTS = [
     live: 'https://grid-advisor-yipp.onrender.com',
   },
   {
-    name: 'AI Travel Planner', tag: 'AI Agents · In Progress', cat: 'AI/ML', color: '#34d399', icon: '✈️',
-    desc: 'Agentic AI travel planning system using LangGraph that converts natural-language trip requirements into optimized multi-day itineraries with real-time WebSocket streaming and interactive maps.',
-    tech: ['LangGraph', 'FastAPI', 'React', 'WebSockets', 'Redis', 'OSRM'],
-    github: null,
+    name: 'AI Travel Agent', tag: 'Agentic AI · Travel Planning', cat: 'AI/ML', color: '#34d399', icon: '✈️',
+    desc: 'LangGraph agent that turns natural-language travel preferences into day-by-day itineraries, searches flights, hotels, restaurants and attractions, adapts plans to weather, and streams results to an interactive React chat and map.',
+    tech: ['Python', 'LangGraph', 'LangChain', 'FastAPI', 'Pydantic', 'React', 'TypeScript', 'Tailwind CSS', 'Leaflet'],
+    github: 'https://github.com/Nishra2611/ai-travel-agent',
     live: null,
   },
   {

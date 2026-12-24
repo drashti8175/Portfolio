@@ -42,7 +42,7 @@
 | [PhishGuard AI](https://github.com/drashti8175/PhishGuard-AI) | ML · Security | Demo |
 | [EcoPolicy AI](https://github.com/drashti8175/ecopolicy-ai) | ClimateTech · Sustainability | Demo |
 | [Power Outage Prediction & Grid Equipment Failure Advisor](https://github.com/24CS059Aemi/bob-ai-hackathon-SyntaxX) | AI · IBM BOB Hackathon | Team Repository |
-| AI Travel Planner | AI Agents · LangGraph | In Progress · No public repo |
+| [AI Travel Agent](https://github.com/Nishra2611/ai-travel-agent) | Agentic AI · Travel Planning | GitHub Repository |
 | LogicLab | College Mathematics Poster · Semester 3 | Presented · No public repo |
 | [MediCore — Clinic Management System](https://github.com/drashti8175/FINAL_SGP__PROJECT) | Full Stack · SQLite | Course Project |
 | [Foodie App](https://github.com/drashti8175/Foodie-App) | React Native · Recipe App | Coursera Project |
