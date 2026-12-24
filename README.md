@@ -40,6 +40,8 @@
 | KNN Interactive Classroom | AI / ML | ✅ Live |
 | VisionFlow AI | AI / ML | ✅ Live |
 | PhishGuard AI | ML · Security | ✅ Live |
+| EcoPolicy AI | ClimateTech · Sustainability | ✅ Live |
+| Power Outage Prediction & Grid Equipment Failure Advisor | AI · IBM BOB Hackathon | ✅ Live |
 | AI Travel Planner | AI Agents · LangGraph | 🔧 In Progress |
 | LogicLab | AI · ISEF | 🔧 In Progress |
 | MediCore | Full Stack | 🔧 In Progress |
@@ -120,7 +122,9 @@ student-portfolio/
 
 - 📍 Navsari, Gujarat
 - 🥇 1st Position — Lifelong Learner Award, CSPIT CHARUSAT
-- 🎓 IBM AI for Sustainability Internship (1M1B · AICTE · Sep 2026)
+- 🎓 IBM AI for Sustainability Internship (1M1B · AICTE · Jul–Sep 2026)
+- ⚡ IBM BOB AI Innovation Hackathon offline-round shortlist (78 of 600+ teams)
+- 🌐 GirlScript Summer of Code 2026 — AI / Agents Track
 - 🔥 LeetCode 50 Days Badge 2026
 - 🐍 Kaggle Python & Pandas Badges
 

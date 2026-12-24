@@ -25,7 +25,9 @@ export default function Contact() {
             <div className="contact-item-icon">💻</div>
             <div>
               <h4>GitHub</h4>
-              <p>github.com</p>
+              <a href="https://github.com/drashti8175" target="_blank" rel="noreferrer">
+                github.com/drashti8175
+              </a>
             </div>
           </div>
           <button

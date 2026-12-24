@@ -7,8 +7,9 @@ import drashtiPhoto from '../assets/drashti.jpeg';
 
 const SKILLS_GROUPED = [
   { category: 'Languages',        icon: '⚡', color: '#f59e0b', items: ['Python', 'JavaScript', 'TypeScript', 'C', 'C++', 'Java', 'PHP'] },
-  { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'Computer Vision', 'RAG Systems', 'Vector DBs', 'Embeddings'] },
-  { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Vite', 'WebSockets'] },
+  { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['Artificial Intelligence', 'Generative AI', 'LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'Computer Vision', 'RAG Systems', 'Vector DBs', 'Embeddings', 'Agentic AI', 'Responsible AI', 'Sustainability', 'UN SDGs', 'IBM watsonx.ai'] },
+  { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Vite', 'WebSockets', 'TypeScript', 'Tailwind CSS', 'tRPC'] },
+  { category: 'Data & Visualization', icon: '📊', color: '#60a5fa', items: ['Pandas', 'NumPy', 'Matplotlib', 'Plotly'] },
   { category: 'Databases',        icon: '🗄️', color: '#60a5fa', items: ['MongoDB', 'MySQL', 'Redis', 'SQLite', 'Oracle'] },
   { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'Kaggle', 'LeetCode', 'VS Code'] },
 ];
@@ -18,7 +19,7 @@ const PROJECTS = [
     name: 'KNN Interactive Classroom', tag: 'ML · Deployed', cat: 'AI/ML', color: '#e879f9', icon: '📊',
     desc: 'Interactive ML learning tool with 2D/3D/4D visualizations, real-time KNN predictions, adjustable K values, multiple voting methods, automatic K selection, and custom CSV upload.',
     tech: ['Python', 'Streamlit', 'Scikit-learn', 'Pandas', 'NumPy', 'Plotly'],
-    github: 'https://github.com/drashti8175/KNN-Interactive-Classroom',
+    github: 'https://github.com/drashti8175/knn-interactive-classroom',
     live: 'https://knn-interactive-classroom-lakhurl9uuwb4vttzaardi.streamlit.app/',
   },
   {
@@ -36,17 +37,31 @@ const PROJECTS = [
     live: 'https://phishguard-ai-frontend.onrender.com',
   },
   {
+    name: 'EcoPolicy AI', tag: 'ClimateTech · Sustainability · Deployed', cat: 'AI/ML', color: '#34d399', icon: '🌿',
+    desc: 'Urban climate decision-support simulator for 85+ Indian cities. Adjust five policy levers, compare projected CO₂, AQI, electricity demand and Green Score, and use an optimizer that evaluates 161,051 combinations. Export a three-page brief; results are scenario projections, not predictions.',
+    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Express', 'tRPC', 'UN SDGs 7 · 11 · 13'],
+    github: 'https://github.com/drashti8175/ecopolicy-ai',
+    live: 'https://ecopolicy-ai-1.onrender.com',
+  },
+  {
+    name: 'Power Outage Prediction & Grid Equipment Failure Advisor', tag: 'AI · Grid Reliability · Hackathon', cat: 'AI/ML', color: '#f97316', icon: '⚡',
+    desc: 'Team SyntaxX prototype dashboard for 15 simulated grid assets. Combines sensor, weather and historical signals into explainable risk scores, prioritized maintenance and crew plans, and AI-generated briefings; it does not monitor live utility assets.',
+    tech: ['Python', 'FastAPI', 'React', 'TypeScript', 'Tailwind CSS', 'Docker', 'SQLite', 'IBM watsonx.ai'],
+    github: 'https://github.com/24CS059Aemi/bob-ai-hackathon-SyntaxX',
+    live: 'https://grid-advisor-yipp.onrender.com',
+  },
+  {
     name: 'AI Travel Planner', tag: 'AI Agents · LangGraph', cat: 'AI/ML', color: '#34d399', icon: '✈️',
     desc: 'Agentic AI travel planning system using LangGraph that converts natural-language trip requirements into optimized multi-day itineraries with real-time WebSocket streaming and interactive maps.',
     tech: ['LangGraph', 'FastAPI', 'React', 'WebSockets', 'Redis', 'OSRM'],
-    github: 'https://github.com/drashti8175/AI-Travel-Planner',
+    github: 'https://github.com/drashti8175',
     live: null,
   },
   {
     name: 'LogicLab', tag: 'AI · ISEF · In Progress', cat: 'AI/ML', color: '#fbbf24', icon: '🧠',
     desc: 'Converts natural-language statements into Boolean logic expressions and generates truth tables. Presented at Maths Poster Presentation & Indian Science & Engineering Fair — State Level.',
     tech: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Genkit AI'],
-    github: 'https://github.com/drashti8175/LogicLab',
+    github: 'https://github.com/drashti8175',
     live: null,
   },
   {
@@ -67,7 +82,7 @@ const PROJECTS = [
     name: 'Student Portfolio', tag: 'React · Vite · Live', cat: 'Full Stack', color: '#34d399', icon: '🌐',
     desc: 'This portfolio — built with React, Vite, Framer Motion, and React Router. Features multi-page routing, GitHub API integration, and a full-stack task manager with Node/Express/MongoDB.',
     tech: ['React.js', 'Vite', 'Framer Motion', 'Node.js', 'Express.js', 'MongoDB'],
-    github: 'https://github.com/drashti8175/student-portfolio',
+    github: 'https://github.com/drashti8175/Portfolio',
     live: null,
   },
   {
@@ -94,8 +109,8 @@ const PROJECTS = [
 ];
 
 const STATS = [
-  { value: '11+',  label: 'Projects Built' },
-  { value: '3',    label: 'Live Deployments' },
+  { value: '13+',  label: 'Projects Built' },
+  { value: '5',    label: 'Live Deployments' },
   { value: '7.43', label: 'SGPA' },
   { value: '1st',  label: 'Lifelong Learner' },
 ];
@@ -108,10 +123,40 @@ const ACHIEVEMENTS = [
     desc: 'Ranked 1st in the department for continuous self-driven learning. Recognised for completing multiple certifications and upskilling consistently beyond the classroom.',
   },
   {
+    icon: '🏆', color: '#a78bfa',
+    title: 'State-Level Indian Science & Engineering Fair Presentation',
+    org: 'Maths Poster Presentation · Indian Science & Engineering Fair',
+    desc: 'Presented LogicLab, a project that translates natural-language statements into Boolean logic expressions and truth tables.',
+  },
+  {
+    icon: '⚡', color: '#f97316',
+    title: 'Offline Round Shortlist — IBM BOB AI Innovation Hackathon 2026',
+    org: 'Team SyntaxX · CDPC, CHARUSAT × IBM',
+    desc: 'Shortlisted among 78 of 600+ teams for the offline round. Built a grid-equipment risk and maintenance-planning prototype; the team was not among the final 15.',
+  },
+  {
+    icon: '🌐', color: '#60a5fa',
+    title: 'GirlScript Summer of Code 2026 — AI / Agents Track',
+    org: 'GirlScript Foundation · Smartly AI Track',
+    desc: 'Participated in the AI / Agents track and received participation certificates for GirlScript Summer of Code and the Smartly AI Track.',
+  },
+  {
     icon: '🎓', color: '#34d399',
     title: 'AI for Sustainability Virtual Internship',
-    org: '1M1B · AICTE · IBM SkillsBuild — Sep 2026',
+    org: '1M1B · AICTE · IBM SkillsBuild — Jul–Sep 2026',
     desc: 'Completed internship covering Responsible AI, UN SDGs, Agentic AI, and RAG systems. Certificate issued on the National Internship Portal.',
+  },
+  {
+    icon: '📜', color: '#a78bfa',
+    title: 'Coursera Course Certificates',
+    org: 'Coursera',
+    desc: 'Python for Data Science, AI & Development; Foundations of Data Structures and Algorithm Analysis; Foundations: Data, Data, Everywhere; Building Web Applications in PHP; and Java Class Library.',
+  },
+  {
+    icon: '🛡️', color: '#34d399',
+    title: 'CyberKavach Community Day 2026',
+    org: 'CyberKavach · Sep 2026',
+    desc: 'Attended the Hacking and Hardware Devices workshop and Ghost Hunt Chapter 2.',
   },
   {
     icon: '🔥', color: '#fb7185',
@@ -135,7 +180,7 @@ const ACHIEVEMENTS = [
 
 const TIMELINE = [
   { year: '2024 – Present', icon: '🎓', color: '#34d399', title: 'B.Tech Computer Engineering', org: 'CHARUSAT — CSPIT, Changa', detail: 'SGPA: 7.43 (Sem 3) · Specialising in AI/ML & Full-Stack Development' },
-  { year: 'Sep 2026',       icon: '🏢', color: '#e879f9', title: 'AI for Sustainability Internship', org: '1M1B · AICTE · IBM SkillsBuild', detail: 'Responsible AI · UN SDGs · Agentic AI · RAG Systems' },
+  { year: 'Jul–Sep 2026',   icon: '🏢', color: '#e879f9', title: 'AI for Sustainability Internship', org: '1M1B · AICTE · IBM SkillsBuild', detail: 'Responsible AI · UN SDGs · Agentic AI · RAG Systems' },
   { year: '2025',           icon: '🥇', color: '#fbbf24', title: '1st Position — Lifelong Learner', org: 'CSPIT, CHARUSAT', detail: 'Top rank in CE dept. for continuous self-driven learning' },
   { year: '2022',           icon: '📚', color: '#60a5fa', title: '10th Board — 93.00%', org: 'A B School, Navsari', detail: 'Distinction in Science and Mathematics' },
 ];
@@ -242,7 +287,7 @@ export default function Home() {
             <div className="photo-chips">
               <span className="chip">🤖 AI Engineer</span>
               <span className="chip">🥇 1st Position</span>
-              <span className="chip">🚀 3 Live Apps</span>
+              <span className="chip">🚀 5 Live Apps</span>
             </div>
           </div>
         </motion.div>
@@ -279,7 +324,7 @@ export default function Home() {
         <motion.div className="sec-header" {...fadeUp()}>
           <div className="sec-tag">Work Showcase</div>
           <h2 className="sec-title">All <span>Projects</span></h2>
-          <p className="sec-sub">11 projects — AI/ML, Data Science, Full Stack, and deployed applications.</p>
+          <p className="sec-sub">13 projects — AI/ML, Data Science, Full Stack, and deployed applications.</p>
         </motion.div>
         <div className="proj-filters">
           {['All','AI/ML','Full Stack'].map(cat => (

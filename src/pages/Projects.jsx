@@ -9,7 +9,7 @@ const FALLBACK = [
     description: 'AI video understanding platform with multimodal pipelines.',
     stargazers_count: 0,
     language: 'Python',
-    html_url: 'https://github.com/drashti8175',
+    html_url: 'https://github.com/drashti8175/VisionFlow-AI',
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const FALLBACK = [
     description: 'ML-based phishing detection with FastAPI + React.',
     stargazers_count: 0,
     language: 'Python',
-    html_url: 'https://github.com/drashti8175',
+    html_url: 'https://github.com/drashti8175/PhishGuard-AI',
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const FALLBACK = [
     description: 'Full-stack clinic management with Socket.IO and JWT auth.',
     stargazers_count: 0,
     language: 'JavaScript',
-    html_url: 'https://github.com/drashti8175',
+    html_url: 'https://github.com/drashti8175/FINAL_SGP__PROJECT',
   },
   {
     id: 5,
@@ -49,7 +49,23 @@ const FALLBACK = [
     description: 'Retail inventory system with MySQL triggers and stored procedures.',
     stargazers_count: 0,
     language: 'JavaScript',
-    html_url: 'https://github.com/drashti8175',
+    html_url: 'https://github.com/drashti8175/SGP_PROJECT',
+  },
+  {
+    id: 7,
+    name: 'ecopolicy-ai',
+    description: 'Climate policy scenario simulator for Indian cities, built during the AI for Sustainability internship.',
+    stargazers_count: 0,
+    language: 'TypeScript',
+    html_url: 'https://github.com/drashti8175/ecopolicy-ai',
+  },
+  {
+    id: 8,
+    name: 'bob-ai-hackathon-SyntaxX',
+    description: 'Team SyntaxX prototype for predicting grid equipment risk and planning maintenance.',
+    stargazers_count: 0,
+    language: 'Python',
+    html_url: 'https://github.com/24CS059Aemi/bob-ai-hackathon-SyntaxX',
   },
 ];
 
