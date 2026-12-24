@@ -5,14 +5,22 @@ import ErrorMessage from '../components/ErrorMessage';
 const FALLBACK = [
   {
     id: 1,
+    name: 'knn-interactive-classroom',
+    description: 'Interactive KNN classification in 2D, 3D and 4D with adjustable voting and CSV upload.',
+    stargazers_count: 0,
+    language: 'Python',
+    html_url: 'https://github.com/drashti8175/knn-interactive-classroom',
+  },
+  {
+    id: 2,
     name: 'VisionFlow-AI',
-    description: 'AI video understanding platform with multimodal pipelines.',
+    description: 'AI meeting assistant for transcription, summaries, action items and semantic search.',
     stargazers_count: 0,
     language: 'Python',
     html_url: 'https://github.com/drashti8175/VisionFlow-AI',
   },
   {
-    id: 2,
+    id: 3,
     name: 'PhishGuard-AI',
     description: 'ML-based phishing detection with FastAPI + React.',
     stargazers_count: 0,
@@ -20,47 +28,71 @@ const FALLBACK = [
     html_url: 'https://github.com/drashti8175/PhishGuard-AI',
   },
   {
-    id: 3,
-    name: 'AI-Travel-Planner',
-    description: 'LangGraph agentic travel planner with WebSocket streaming.',
-    stargazers_count: 0,
-    language: 'Python',
-    html_url: 'https://github.com/drashti8175',
-  },
-  {
     id: 4,
-    name: 'MediCore',
-    description: 'Full-stack clinic management with Socket.IO and JWT auth.',
-    stargazers_count: 0,
-    language: 'JavaScript',
-    html_url: 'https://github.com/drashti8175/FINAL_SGP__PROJECT',
-  },
-  {
-    id: 5,
-    name: 'LogicLab',
-    description: 'Converts natural language to Boolean logic and truth tables.',
-    stargazers_count: 0,
-    language: 'TypeScript',
-    html_url: 'https://github.com/drashti8175',
-  },
-  {
-    id: 6,
-    name: 'ShopStack',
-    description: 'Retail inventory system with MySQL triggers and stored procedures.',
-    stargazers_count: 0,
-    language: 'JavaScript',
-    html_url: 'https://github.com/drashti8175/SGP_PROJECT',
-  },
-  {
-    id: 7,
     name: 'ecopolicy-ai',
-    description: 'Climate policy scenario simulator for Indian cities, built during the AI for Sustainability internship.',
+    description: 'Climate policy scenario simulator for 85+ Indian cities.',
     stargazers_count: 0,
     language: 'TypeScript',
     html_url: 'https://github.com/drashti8175/ecopolicy-ai',
   },
   {
+    id: 5,
+    name: 'FINAL_SGP__PROJECT',
+    description: 'MediCore clinic management system with role-based access, JWT and Socket.IO queues.',
+    stargazers_count: 0,
+    language: 'JavaScript',
+    html_url: 'https://github.com/drashti8175/FINAL_SGP__PROJECT',
+  },
+  {
+    id: 6,
+    name: 'Foodie-App',
+    description: 'React Native recipe app with categories, favorites and personal recipe management.',
+    stargazers_count: 0,
+    language: 'JavaScript',
+    html_url: 'https://github.com/drashti8175/Foodie-App',
+  },
+  {
+    id: 7,
+    name: '-itue301-exam-24CE079-Batch-D1',
+    description: 'BiteBliss full-stack food ordering app with restaurant search and order tracking.',
+    stargazers_count: 0,
+    language: 'JavaScript',
+    html_url: 'https://github.com/drashti8175/-itue301-exam-24CE079-Batch-D1',
+  },
+  {
     id: 8,
+    name: '-itue301--exam-24CE079-D1',
+    description: 'SwiftParcel courier management platform for parcel booking, hubs and tracking.',
+    stargazers_count: 0,
+    language: 'JavaScript',
+    html_url: 'https://github.com/drashti8175/-itue301--exam-24CE079-D1',
+  },
+  {
+    id: 9,
+    name: 'spacex-falcon9-capstone',
+    description: 'Exploratory analysis and classification models for Falcon 9 first-stage landing prediction.',
+    stargazers_count: 0,
+    language: 'Jupyter Notebook',
+    html_url: 'https://github.com/drashti8175/spacex-falcon9-capstone',
+  },
+  {
+    id: 10,
+    name: '100_days_100_web_project',
+    description: 'A series of small web projects using HTML, CSS and JavaScript.',
+    stargazers_count: 0,
+    language: 'JavaScript',
+    html_url: 'https://github.com/drashti8175/100_days_100_web_project',
+  },
+  {
+    id: 11,
+    name: 'Portfolio',
+    description: 'Personal portfolio built with React and Vite.',
+    stargazers_count: 0,
+    language: 'JavaScript',
+    html_url: 'https://github.com/drashti8175/Portfolio',
+  },
+  {
+    id: 12,
     name: 'bob-ai-hackathon-SyntaxX',
     description: 'Team SyntaxX prototype for predicting grid equipment risk and planning maintenance.',
     stargazers_count: 0,
@@ -91,7 +123,10 @@ export default function Projects() {
       })
       .then((data) => {
         if (Array.isArray(data) && data.length > 0) {
-          setRepos(data);
+          const visibleRepos = data.filter(
+            (repo) => !['Clinic-Management', 'SGP_PROJECT'].includes(repo.name)
+          );
+          setRepos(visibleRepos.length > 0 ? visibleRepos : FALLBACK);
         } else {
           setRepos(FALLBACK);
         }

@@ -2,7 +2,7 @@
 
 > Personal portfolio website built with React + Vite. Features a full-page home with scroll-spy navigation, animated sections, project showcase, achievements timeline, and a full-stack task manager.
 
-**Live:** _coming soon_ &nbsp;|&nbsp; **GitHub:** [drashti8175](https://github.com/drashti8175) &nbsp;|&nbsp; **LinkedIn:** [drashti-patel-31ba52333](https://www.linkedin.com/in/drashti-patel-31ba52333/)
+**Live:** [Portfolio](https://drashti8175.github.io/Portfolio/) &nbsp;|&nbsp; **GitHub:** [drashti8175](https://github.com/drashti8175) &nbsp;|&nbsp; **LinkedIn:** [Drashti Patel](https://www.linkedin.com/in/drashti-patel-31ba52333/)
 
 ---
 
@@ -10,9 +10,9 @@
 
 | Layer | Technologies |
 |---|---|
-| Frontend | React 18, Vite, React Router v6 |
+| Frontend | React 19, Vite, React Router v7 |
 | Animations | Framer Motion, React Type Animation |
-| Styling | CSS Modules (split into 8 files), Playfair Display + DM Sans fonts |
+| Styling | CSS, Playfair Display + DM Sans fonts |
 | Backend | Node.js, Express.js |
 | Database | MongoDB + Mongoose |
 | Auth | JWT (JSON Web Tokens) |
@@ -23,7 +23,7 @@
 
 - **Single-page portfolio** — Hero, Skills, Projects, Achievements, Journey, Contact sections
 - **Scroll-spy navigation** — active link highlights as you scroll
-- **Project filter tabs** — filter by AI/ML or Full Stack
+- **Project filter tabs** — filter by AI/ML, Full Stack, or Mobile
 - **Framer Motion animations** — fade-up and slide-in on scroll
 - **Type animation** — rotating role titles in the hero
 - **Full-stack Task Manager** — CRUD with Express + MongoDB backend, JWT auth
@@ -35,20 +35,22 @@
 
 ## Projects Showcased
 
-| Project | Category | Status |
+| Project | Category | Code / Status |
 |---|---|---|
-| KNN Interactive Classroom | AI / ML | ✅ Live |
-| VisionFlow AI | AI / ML | ✅ Live |
-| PhishGuard AI | ML · Security | ✅ Live |
-| EcoPolicy AI | ClimateTech · Sustainability | ✅ Live |
-| Power Outage Prediction & Grid Equipment Failure Advisor | AI · IBM BOB Hackathon | ✅ Live |
-| AI Travel Planner | AI Agents · LangGraph | 🔧 In Progress |
-| LogicLab | AI · ISEF | 🔧 In Progress |
-| MediCore | Full Stack | 🔧 In Progress |
-| ShopStack | Full Stack | 🔧 In Progress |
-| SpaceX Falcon 9 Capstone | ML · Data Science | 🔧 In Progress |
-| 100 Days 100 Web Projects | Web Challenge | 🔧 In Progress |
-| Student Portfolio | Full Stack | 🔧 In Progress |
+| [KNN Interactive Classroom](https://github.com/drashti8175/knn-interactive-classroom) | AI / ML | Demo |
+| [VisionFlow AI — Meeting Assistant](https://github.com/drashti8175/VisionFlow-AI) | AI · Full Stack | Repository |
+| [PhishGuard AI](https://github.com/drashti8175/PhishGuard-AI) | ML · Security | Demo |
+| [EcoPolicy AI](https://github.com/drashti8175/ecopolicy-ai) | ClimateTech · Sustainability | Demo |
+| [Power Outage Prediction & Grid Equipment Failure Advisor](https://github.com/24CS059Aemi/bob-ai-hackathon-SyntaxX) | AI · IBM BOB Hackathon | Team Repository |
+| AI Travel Planner | AI Agents · LangGraph | In Progress · No public repo |
+| LogicLab | College Mathematics Poster · Semester 3 | Presented · No public repo |
+| [MediCore — Clinic Management System](https://github.com/drashti8175/FINAL_SGP__PROJECT) | Full Stack · SQLite | Course Project |
+| [Foodie App](https://github.com/drashti8175/Foodie-App) | React Native · Recipe App | Coursera Project |
+| [BiteBliss](https://github.com/drashti8175/-itue301-exam-24CE079-Batch-D1) | Full Stack · Food Ordering | Practical Project |
+| [SwiftParcel](https://github.com/drashti8175/-itue301--exam-24CE079-D1) | Full Stack · Courier Management | Practical Project |
+| [SpaceX Falcon 9 Capstone](https://github.com/drashti8175/spacex-falcon9-capstone) | ML · Data Science | Completed |
+| [100 Days 100 Web Projects](https://github.com/drashti8175/100_days_100_web_project) | Web Challenge | In Progress |
+| [Student Portfolio](https://github.com/drashti8175/Portfolio) | Full Stack | Live |
 
 ---
 
@@ -120,7 +122,8 @@ student-portfolio/
 **Drashti Patel** — B.Tech Computer Engineering, CHARUSAT (2024–28)
 
 - 📍 Navsari, Gujarat
-- 🥇 1st Position — Lifelong Learner Award, CSPIT CHARUSAT
+- 🥇 1st Position — Lifelong Learner Achievement category, CSPIT CHARUSAT
+- 🧮 LogicLab — Semester 3 college Mathematics poster presentation (Team G49)
 - 🎓 IBM AI for Sustainability Internship (1M1B · AICTE · Jul–Sep 2026)
 - ⚡ IBM BOB AI Innovation Hackathon offline-round shortlist (78 of 600+ teams)
 - 🌐 GirlScript Summer of Code 2026 — AI / Agents Track
@@ -131,4 +134,4 @@ student-portfolio/
 
 ---
 
-<p align="center">Made with React + Vite · Drashti Patel · 2025</p>
+<p align="center">Made with React + Vite · Drashti Patel · 2026</p>

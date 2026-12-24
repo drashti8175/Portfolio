@@ -7,11 +7,11 @@ import drashtiPhoto from '../assets/drashti.jpeg';
 
 const SKILLS_GROUPED = [
   { category: 'Languages',        icon: '⚡', color: '#f59e0b', items: ['Python', 'JavaScript', 'TypeScript', 'C', 'C++', 'Java', 'PHP'] },
-  { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['Artificial Intelligence', 'Generative AI', 'LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'Computer Vision', 'RAG Systems', 'Vector DBs', 'Embeddings', 'Agentic AI', 'Responsible AI', 'Sustainability', 'UN SDGs', 'IBM watsonx.ai'] },
-  { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Vite', 'WebSockets', 'TypeScript', 'Tailwind CSS', 'tRPC'] },
-  { category: 'Data & Visualization', icon: '📊', color: '#60a5fa', items: ['Pandas', 'NumPy', 'Matplotlib', 'Plotly'] },
-  { category: 'Databases',        icon: '🗄️', color: '#60a5fa', items: ['MongoDB', 'MySQL', 'Redis', 'SQLite', 'Oracle'] },
-  { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'Kaggle', 'LeetCode', 'VS Code'] },
+  { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['Artificial Intelligence', 'Generative AI', 'LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'RAG Systems', 'ChromaDB', 'Embeddings', 'Agentic AI', 'Responsible AI', 'Sustainability', 'UN SDGs', 'IBM watsonx.ai'] },
+  { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'React Native', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Expo', 'React Navigation', 'Vite', 'WebSockets', 'Tailwind CSS', 'tRPC'] },
+  { category: 'Data & Visualization', icon: '📊', color: '#60a5fa', items: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Plotly'] },
+  { category: 'Databases',        icon: '🗄️', color: '#60a5fa', items: ['MongoDB', 'MySQL', 'Redis', 'SQLite', 'PostgreSQL'] },
+  { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'AWS'] },
 ];
 
 const PROJECTS = [
@@ -23,11 +23,11 @@ const PROJECTS = [
     live: 'https://knn-interactive-classroom-lakhurl9uuwb4vttzaardi.streamlit.app/',
   },
   {
-    name: 'VisionFlow AI', tag: 'AI · Full Stack · Deployed', cat: 'AI/ML', color: '#a78bfa', icon: '🎬',
-    desc: 'AI video understanding platform that converts long-form videos into searchable transcripts, summaries, and structured insights using multimodal AI pipelines.',
-    tech: ['Python', 'FastAPI', 'React', 'Next.js', 'Docker', 'Computer Vision', 'LLMs'],
+    name: 'VisionFlow AI', tag: 'AI · Meeting Assistant', cat: 'AI/ML', color: '#a78bfa', icon: '🎙️',
+    desc: 'AI meeting assistant for uploaded recordings: transcribes audio/video, identifies speakers, summarizes discussions, extracts action items, and supports semantic search over past meetings.',
+    tech: ['Python', 'FastAPI', 'Next.js', 'React', 'PostgreSQL', 'ChromaDB', 'Whisper', 'RAG', 'Redis', 'Celery', 'Docker'],
     github: 'https://github.com/drashti8175/VisionFlow-AI',
-    live: 'https://visionflow-ai-1.onrender.com/',
+    live: null,
   },
   {
     name: 'PhishGuard AI', tag: 'ML · Security · Deployed', cat: 'AI/ML', color: '#fb7185', icon: '🛡️',
@@ -51,31 +51,45 @@ const PROJECTS = [
     live: 'https://grid-advisor-yipp.onrender.com',
   },
   {
-    name: 'AI Travel Planner', tag: 'AI Agents · LangGraph', cat: 'AI/ML', color: '#34d399', icon: '✈️',
+    name: 'AI Travel Planner', tag: 'AI Agents · In Progress', cat: 'AI/ML', color: '#34d399', icon: '✈️',
     desc: 'Agentic AI travel planning system using LangGraph that converts natural-language trip requirements into optimized multi-day itineraries with real-time WebSocket streaming and interactive maps.',
     tech: ['LangGraph', 'FastAPI', 'React', 'WebSockets', 'Redis', 'OSRM'],
-    github: 'https://github.com/drashti8175',
+    github: null,
     live: null,
   },
   {
-    name: 'LogicLab', tag: 'AI · ISEF · In Progress', cat: 'AI/ML', color: '#fbbf24', icon: '🧠',
-    desc: 'Converts natural-language statements into Boolean logic expressions and generates truth tables. Presented at Maths Poster Presentation & Indian Science & Engineering Fair — State Level.',
+    name: 'LogicLab', tag: 'College Mathematics Poster · Semester 3', cat: 'AI/ML', color: '#fbbf24', icon: '🧮',
+    desc: 'Built by Team G49 for a Semester 3 college Mathematics poster presentation. The TypeScript and Next.js app translates natural-language statements into Boolean expressions, generates truth tables, and visualizes logical relationships. Planned extensions include circuit generation and larger expressions.',
     tech: ['TypeScript', 'Next.js', 'Tailwind CSS', 'Genkit AI'],
-    github: 'https://github.com/drashti8175',
+    github: null,
     live: null,
   },
   {
     name: 'MediCore — Clinic Management System', tag: 'Full Stack · Sem-4', cat: 'Full Stack', color: '#60a5fa', icon: '🏥',
-    desc: 'Clinic management system for patient registration, appointments and doctor management, with role-based access, JWT authentication, a real-time queue via Socket.IO, and revenue and appointment analytics.',
-    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB Atlas', 'Socket.IO', 'JWT', 'HTML', 'CSS', 'JavaScript'],
+    desc: 'Full-stack clinic management system with role-based admin, doctor, receptionist and patient flows; JWT authentication; real-time queue updates; patient booking; and digital prescriptions.',
+    tech: ['Node.js', 'Express.js', 'SQLite', 'HTML', 'CSS', 'JavaScript', 'Socket.IO', 'JWT'],
     github: 'https://github.com/drashti8175/FINAL_SGP__PROJECT',
     live: null,
   },
   {
-    name: 'ShopStack', tag: 'Full Stack · Sem-4', cat: 'Full Stack', color: '#f97316', icon: '🛒',
-    desc: 'Retail inventory management system with MySQL triggers, stored procedures, product/sales/supplier management, and an analytics dashboard for business insights.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MySQL'],
-    github: 'https://github.com/drashti8175/SGP_PROJECT',
+    name: 'Foodie App', tag: 'React Native · Expo', cat: 'Mobile', color: '#f97316', icon: '🍲',
+    desc: 'Mobile recipe app with 12 browseable categories, recipe details, favorites, and a personal recipe collection with add, edit and delete flows.',
+    tech: ['React Native', 'Expo', 'React Navigation', 'React Context'],
+    github: 'https://github.com/drashti8175/Foodie-App',
+    live: null,
+  },
+  {
+    name: 'BiteBliss', tag: 'Full Stack · Food Ordering', cat: 'Full Stack', color: '#fb7185', icon: '🍽️',
+    desc: 'MERN food ordering app with restaurant search and cuisine filters, order status tracking, customer authentication, and a protected admin dashboard.',
+    tech: ['React', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
+    github: 'https://github.com/drashti8175/-itue301-exam-24CE079-Batch-D1',
+    live: null,
+  },
+  {
+    name: 'SwiftParcel', tag: 'Full Stack · Courier Management', cat: 'Full Stack', color: '#60a5fa', icon: '📦',
+    desc: 'Courier management platform for parcel booking and tracking, with customer accounts, hub operations, agent workflows, status updates, and cached hub data.',
+    tech: ['React', 'Vite', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'Node-Cache'],
+    github: 'https://github.com/drashti8175/-itue301--exam-24CE079-D1',
     live: null,
   },
   {
@@ -83,12 +97,12 @@ const PROJECTS = [
     desc: 'This portfolio — built with React, Vite, Framer Motion, and React Router. Features multi-page routing, GitHub API integration, and a full-stack task manager with Node/Express/MongoDB.',
     tech: ['React.js', 'Vite', 'Framer Motion', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/drashti8175/Portfolio',
-    live: null,
+    live: 'https://drashti8175.github.io/Portfolio/',
   },
   {
     name: 'SpaceX Falcon 9 Capstone', tag: 'ML · Data Science', cat: 'AI/ML', color: '#60a5fa', icon: '🚀',
-    desc: 'IBM Data Science Capstone — predicts Falcon 9 first-stage landing success using classification models. Includes EDA, SQL queries, Folium maps, Plotly Dash dashboard, and Scikit-learn ML pipeline.',
-    tech: ['Python', 'Scikit-learn', 'Pandas', 'Plotly', 'Folium', 'SQL', 'Jupyter'],
+    desc: 'Analyzes Falcon 9 launch data and compares classification models to predict first-stage landing success; the repository reports a Decision Tree as its best-performing model.',
+    tech: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Scikit-learn', 'SQL', 'Jupyter'],
     github: 'https://github.com/drashti8175/spacex-falcon9-capstone',
     live: null,
   },
@@ -102,8 +116,8 @@ const PROJECTS = [
 ];
 
 const STATS = [
-  { value: '12',   label: 'Projects Built' },
-  { value: '5',    label: 'Live Deployments' },
+  { value: '14',   label: 'Projects Built' },
+  { value: '5',    label: 'Deployed Links' },
   { value: '7.43', label: 'SGPA' },
   { value: '1st',  label: 'Lifelong Learner' },
 ];
@@ -111,15 +125,15 @@ const STATS = [
 const ACHIEVEMENTS = [
   {
     icon: '🥇', color: '#fbbf24',
-    title: '1st Position — Lifelong Learner Award',
+    title: '1st Position — Lifelong Learner Achievement',
     org: 'CSPIT, CHARUSAT — Computer Engineering Dept.',
-    desc: 'Ranked 1st in the department for continuous self-driven learning. Recognised for completing multiple certifications and upskilling consistently beyond the classroom.',
+    desc: 'Earned first place in the Computer Engineering Department’s Lifelong Learner Achievement category, recognizing continuous learning through Coursera.',
   },
   {
     icon: '🏆', color: '#a78bfa',
-    title: 'State-Level Indian Science & Engineering Fair Presentation',
-    org: 'Maths Poster Presentation · Indian Science & Engineering Fair',
-    desc: 'Presented LogicLab, a project that translates natural-language statements into Boolean logic expressions and truth tables.',
+    title: 'Mathematics Poster Presentation — Semester 3',
+    org: 'CHARUSAT · Team G49',
+    desc: 'Presented LogicLab, an interactive natural-language-to-Boolean-logic and truth-table project, as part of the college Mathematics poster presentation.',
   },
   {
     icon: '⚡', color: '#f97316',
@@ -137,13 +151,7 @@ const ACHIEVEMENTS = [
     icon: '🎓', color: '#34d399',
     title: 'AI for Sustainability Virtual Internship',
     org: '1M1B · AICTE · IBM SkillsBuild — Jul–Sep 2026',
-    desc: 'Completed internship covering Responsible AI, UN SDGs, Agentic AI, and RAG systems. Certificate issued on the National Internship Portal.',
-  },
-  {
-    icon: '📜', color: '#a78bfa',
-    title: 'Coursera Course Certificates',
-    org: 'Coursera',
-    desc: 'Python for Data Science, AI & Development; Foundations of Data Structures and Algorithm Analysis; Foundations: Data, Data, Everywhere; Building Web Applications in PHP; and Java Class Library.',
+    desc: 'Completed a virtual internship supported by AICTE in collaboration with IBM SkillsBuild, focused on Responsible AI, UN SDGs, Agentic AI, and RAG.',
   },
   {
     icon: '🛡️', color: '#34d399',
@@ -151,38 +159,27 @@ const ACHIEVEMENTS = [
     org: 'CyberKavach · Sep 2026',
     desc: 'Attended the Hacking and Hardware Devices workshop and Ghost Hunt Chapter 2.',
   },
-  {
-    icon: '🔥', color: '#fb7185',
-    title: 'LeetCode 50 Days Badge — 2026',
-    org: 'LeetCode',
-    desc: 'Maintained a 50-day daily problem-solving streak on LeetCode, strengthening DSA, logical thinking, and coding consistency. All solutions on GitHub.',
-  },
-  {
-    icon: '🐍', color: '#60a5fa',
-    title: 'Kaggle Python Coder Badge',
-    org: 'Kaggle',
-    desc: 'Earned the Python Coder badge through hands-on coding practice in Data Science, Machine Learning, and AI problem solving.',
-  },
-  {
-    icon: '📊', color: '#e879f9',
-    title: 'Kaggle Pandas Course Completion',
-    org: 'Kaggle',
-    desc: 'Completed the Pandas course covering DataFrames, data cleaning, grouping, aggregation, missing values, and real-world data analysis.',
-  },
 ];
 
 const TIMELINE = [
   { year: '2024 – Present', icon: '🎓', color: '#34d399', title: 'B.Tech Computer Engineering', org: 'CHARUSAT — CSPIT, Changa', detail: 'SGPA: 7.43 (Sem 3) · Specialising in AI/ML & Full-Stack Development' },
   { year: 'Jul–Sep 2026',   icon: '🏢', color: '#e879f9', title: 'AI for Sustainability Internship', org: '1M1B · AICTE · IBM SkillsBuild', detail: 'Responsible AI · UN SDGs · Agentic AI · RAG Systems' },
-  { year: '2025',           icon: '🥇', color: '#fbbf24', title: '1st Position — Lifelong Learner', org: 'CSPIT, CHARUSAT', detail: 'Top rank in CE dept. for continuous self-driven learning' },
+  { year: '2025',           icon: '🥇', color: '#fbbf24', title: '1st Position — Lifelong Learner', org: 'CSPIT, CHARUSAT', detail: 'First place in CE department Lifelong Learner category' },
   { year: '2022',           icon: '📚', color: '#60a5fa', title: '10th Board — 93.00%', org: 'A B School, Navsari', detail: 'Distinction in Science and Mathematics' },
 ];
 
 const CERTS = [
-  { name: 'AI for Sustainability',     issuer: 'IBM SkillsBuild · AICTE',  color: '#34d399', url: 'https://www.linkedin.com/in/drashti-patel-31ba52333/' },
-  { name: 'Kaggle Python Coder Badge', issuer: 'Kaggle',                   color: '#fbbf24', url: 'https://www.kaggle.com/' },
-  { name: 'Kaggle Pandas Course',      issuer: 'Kaggle',                   color: '#fb7185', url: 'https://www.kaggle.com/' },
-  { name: 'LeetCode 50 Days Badge',    issuer: 'LeetCode · 2026',          color: '#f97316', url: 'https://leetcode.com/' },
+  { name: 'AI for Sustainability', issuer: '1M1B · AICTE · IBM SkillsBuild', color: '#34d399' },
+  { name: 'Python for Data Science, AI & Development', issuer: 'Coursera', color: '#fbbf24' },
+  { name: 'Foundations of Data Structures and Algorithm Analysis', issuer: 'Coursera', color: '#fb7185' },
+  { name: 'Foundations: Data, Data, Everywhere', issuer: 'Coursera', color: '#60a5fa' },
+  { name: 'Building Web Applications in PHP', issuer: 'Coursera', color: '#a78bfa' },
+  { name: 'Java Class Library', issuer: 'Coursera', color: '#f97316' },
+  { name: 'GirlScript Summer of Code 2026 — AI / Agents Track', issuer: 'Participation Certificate', color: '#34d399' },
+  { name: 'Smartly AI Track', issuer: 'Participation Certificate', color: '#60a5fa' },
+  { name: 'Kaggle Python Coder Badge', issuer: 'Kaggle', color: '#fbbf24' },
+  { name: 'Kaggle Pandas Course', issuer: 'Kaggle', color: '#fb7185' },
+  { name: 'LeetCode 50 Days Badge — 2026', issuer: 'LeetCode', color: '#f97316' },
 ];
 
 /* ═══════════════════ COMPONENT ═══════════════════ */
@@ -280,7 +277,7 @@ export default function Home() {
             <div className="photo-chips">
               <span className="chip">🤖 AI Engineer</span>
               <span className="chip">🥇 1st Position</span>
-              <span className="chip">🚀 5 Live Apps</span>
+              <span className="chip">🚀 5 Deployed Links</span>
             </div>
           </div>
         </motion.div>
@@ -317,10 +314,10 @@ export default function Home() {
         <motion.div className="sec-header" {...fadeUp()}>
           <div className="sec-tag">Work Showcase</div>
           <h2 className="sec-title">All <span>Projects</span></h2>
-          <p className="sec-sub">12 projects — AI/ML, Data Science, Full Stack, and deployed applications.</p>
+          <p className="sec-sub">14 projects across AI/ML, sustainability, data science, and full-stack development.</p>
         </motion.div>
         <div className="proj-filters">
-          {['All','AI/ML','Full Stack'].map(cat => (
+          {['All','AI/ML','Full Stack','Mobile'].map(cat => (
             <button key={cat}
               className={`proj-filter-btn ${projFilter === cat ? 'proj-filter-active' : ''}`}
               onClick={() => setProjFilter(cat)}>{cat}
@@ -345,11 +342,11 @@ export default function Home() {
                   {p.tech.map(t => <span key={t} className="tech-badge">{t}</span>)}
                 </div>
                 <div className="proj-actions">
-                  <a href={p.github} target="_blank" rel="noreferrer" className="proj-link-btn">GitHub →</a>
-                  {p.live
-                    ? <a href={p.live} target="_blank" rel="noreferrer" className="proj-live-btn">Live ↗</a>
-                    : <span className="proj-wip-btn">In Progress</span>
+                  {p.github
+                    ? <a href={p.github} target="_blank" rel="noreferrer" className="proj-link-btn">GitHub →</a>
+                    : <span className="proj-wip-btn">No public repository</span>
                   }
+                  {p.live && <a href={p.live} target="_blank" rel="noreferrer" className="proj-live-btn">Live ↗</a>}
                 </div>
               </motion.div>
             ))}
@@ -362,7 +359,7 @@ export default function Home() {
         <motion.div className="sec-header" {...fadeUp()}>
           <div className="sec-tag">Recognition</div>
           <h2 className="sec-title">Achievements & <span>Milestones</span></h2>
-          <p className="sec-sub">Awards, internships, and competitive recognitions.</p>
+          <p className="sec-sub">Awards, internships, academic presentations, and participation.</p>
         </motion.div>
         <div className="ach-grid">
           {ACHIEVEMENTS.map((a, i) => (
@@ -407,24 +404,22 @@ export default function Home() {
           ))}
         </div>
 
-        {/* Certifications — clickable */}
+        {/* Certifications */}
         <motion.div {...fadeUp(0.1)} style={{ marginTop: 72 }}>
           <div className="sec-header" style={{ marginBottom: 32 }}>
             <div className="sec-tag">Credentials</div>
             <h2 className="sec-title" style={{ fontSize: '2rem' }}>Certifications & <span>Badges</span></h2>
-            <p className="sec-sub" style={{ marginTop: 8 }}>Click any certificate to view it.</p>
+            <p className="sec-sub" style={{ marginTop: 8 }}>Selected courses, certificates, and platform badges.</p>
           </div>
           <div className="cert-grid">
             {CERTS.map(c => (
-              <a key={c.name} href={c.url} target="_blank" rel="noreferrer"
-                className="cert-card cert-clickable" style={{ '--cc': c.color }}>
+              <div key={c.name} className="cert-card" style={{ '--cc': c.color }}>
                 <div className="cert-dot-lg" style={{ background: c.color }} />
                 <div className="cert-text">
                   <div className="cert-name">{c.name}</div>
                   <div className="cert-issuer">{c.issuer}</div>
                 </div>
-                <span className="cert-arrow">↗</span>
-              </a>
+              </div>
             ))}
           </div>
         </motion.div>
@@ -487,7 +482,7 @@ export default function Home() {
       {/* ══ FOOTER ══ */}
       <footer className="port-footer">
         <div className="footer-inner">
-          <p className="footer-copy">Drashti Patel · Computer Engineering · CHARUSAT · 2025</p>
+          <p className="footer-copy">Drashti Patel · Computer Engineering · CHARUSAT · 2026</p>
           <div className="footer-links">
             <a href="https://github.com/drashti8175" target="_blank" rel="noreferrer">GitHub</a>
             <span>·</span>
