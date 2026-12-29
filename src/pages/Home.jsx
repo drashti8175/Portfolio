@@ -7,18 +7,19 @@ import drashtiPhoto from '../assets/drashti.jpeg';
 
 const SKILLS_GROUPED = [
   { category: 'Languages',        icon: '⚡', color: '#f59e0b', items: ['Python', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'SQL'] },
-  { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['Artificial Intelligence', 'Generative AI', 'LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'RAG Systems', 'ChromaDB', 'Embeddings', 'Agentic AI', 'Responsible AI', 'Sustainability', 'UN SDGs', 'IBM watsonx.ai'] },
-  { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'React Native', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Expo', 'React Navigation', 'Vite', 'WebSockets', 'Tailwind CSS', 'tRPC'] },
+  { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['Generative AI', 'LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'RAG', 'ChromaDB', 'Embeddings', 'Agentic AI', 'Responsible AI', 'IBM watsonx.ai'] },
+  { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'React Native', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Expo', 'Vite', 'WebSockets', 'Tailwind CSS', 'tRPC'] },
   { category: 'Data & Visualization', icon: '📊', color: '#60a5fa', items: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Plotly'] },
   { category: 'Databases',        icon: '🗄️', color: '#60a5fa', items: ['MongoDB', 'MySQL', 'Redis', 'SQLite', 'PostgreSQL'] },
-  { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'AWS', 'System Design'] },
+  { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'AWS'] },
+  { category: 'Core Concepts',    icon: '🧠', color: '#a78bfa', items: ['System Design'] },
 ];
 
 const PROJECTS = [
   {
     name: 'KNN Interactive Classroom', tag: 'ML · Deployed', cat: 'AI/ML', color: '#e879f9', icon: '📊',
     desc: 'Interactive ML learning tool with 2D/3D/4D visualizations, real-time KNN predictions, adjustable K values, multiple voting methods, automatic K selection, and custom CSV upload.',
-    tech: ['Python', 'Streamlit', 'Scikit-learn', 'Pandas', 'NumPy', 'Plotly'],
+    tech: ['Python', 'Streamlit', 'Scikit-learn', 'Pandas', 'NumPy', 'Matplotlib', 'Plotly'],
     github: 'https://github.com/drashti8175/knn-interactive-classroom',
     live: 'https://knn-interactive-classroom-lakhurl9uuwb4vttzaardi.streamlit.app/',
   },
@@ -148,44 +149,44 @@ const ACHIEVEMENTS = [
     desc: 'Shortlisted among 78 of 600+ teams for the offline round. Built a grid-equipment risk and maintenance-planning prototype; the team was not among the final 15.',
   },
   {
-    icon: '🌐', color: '#60a5fa',
-    title: 'GirlScript Summer of Code 2026 — AI / Agents Track',
-    org: 'GirlScript Foundation · Smartly AI Track',
-    desc: 'Participated in the AI / Agents track and received participation certificates for GirlScript Summer of Code and the Smartly AI Track.',
-  },
-  {
     icon: '🎓', color: '#34d399',
     title: 'AI for Sustainability Virtual Internship',
     org: '1M1B · AICTE · IBM SkillsBuild — Jul–Sep 2026',
     desc: 'Completed a virtual internship supported by AICTE in collaboration with IBM SkillsBuild, focused on Responsible AI, UN SDGs, Agentic AI, and RAG.',
   },
-  {
-    icon: '🛡️', color: '#34d399',
-    title: 'CyberKavach Community Day 2026',
-    org: 'CyberKavach · Sep 2026',
-    desc: 'Attended the Hacking and Hardware Devices workshop and Ghost Hunt Chapter 2.',
-  },
 ];
 
 const TIMELINE = [
-  { year: '2024 – Present', icon: '🎓', color: '#34d399', title: 'B.Tech Computer Engineering', org: 'CHARUSAT — CSPIT, Changa', detail: 'SGPA: 7.43 (Sem 3) · Specialising in AI/ML & Full-Stack Development' },
+  { year: '2024 – 2028', icon: '🎓', color: '#34d399', title: 'B.Tech, Computer Engineering', org: 'Chandubhai S. Patel Institute of Technology, CHARUSAT', detail: '7.43 SGPA (Semester 3)' },
   { year: 'Jul–Sep 2026',   icon: '🏢', color: '#e879f9', title: 'AI for Sustainability Internship', org: '1M1B · AICTE · IBM SkillsBuild', detail: 'Responsible AI · UN SDGs · Agentic AI · RAG Systems' },
   { year: '2025',           icon: '🥇', color: '#fbbf24', title: '1st Position — Lifelong Learner', org: 'CSPIT, CHARUSAT', detail: 'First place in CE department Lifelong Learner category' },
-  { year: '2022',           icon: '📚', color: '#60a5fa', title: '10th Board — 93.00%', org: 'A B School, Navsari', detail: '2nd rank in the district · Distinction in Science and Mathematics' },
+  { year: '2022',           icon: '📚', color: '#60a5fa', title: 'Class 10, GSEB — 93.00%', org: 'A B School, Navsari', detail: '2nd rank in the district' },
 ];
 
 const CERTS = [
-  { name: 'AI for Sustainability', issuer: '1M1B · AICTE · IBM SkillsBuild', color: '#34d399' },
+  { name: 'IBM Data Science', issuer: 'Coursera · Professional Certificate', color: '#34d399' },
+  { name: 'IBM Data Analyst', issuer: 'Coursera · Professional Certificate', color: '#fbbf24' },
+  { name: 'Google Data Analytics', issuer: 'Coursera · Professional Certificate', color: '#fb7185' },
+  { name: 'Google UX Design', issuer: 'Coursera · Professional Certificate', color: '#60a5fa' },
+  { name: 'Microsoft Power BI Data Analyst', issuer: 'Coursera · Professional Certificate', color: '#a78bfa' },
+  { name: 'React Native: Developing Android and iOS Apps', issuer: 'Coursera', color: '#f97316' },
+  { name: 'Introduction to Git and GitHub', issuer: 'Coursera', color: '#34d399' },
+  { name: 'Data Visualization with Python', issuer: 'Coursera', color: '#60a5fa' },
   { name: 'Python for Data Science, AI & Development', issuer: 'Coursera', color: '#fbbf24' },
   { name: 'Foundations of Data Structures and Algorithm Analysis', issuer: 'Coursera', color: '#fb7185' },
-  { name: 'Foundations: Data, Data, Everywhere', issuer: 'Coursera', color: '#60a5fa' },
-  { name: 'Building Web Applications in PHP', issuer: 'Coursera', color: '#a78bfa' },
-  { name: 'Java Class Library', issuer: 'Coursera', color: '#f97316' },
-  { name: 'GirlScript Summer of Code 2026 — AI / Agents Track', issuer: 'Participation Certificate', color: '#34d399' },
-  { name: 'Smartly AI Track', issuer: 'Participation Certificate', color: '#60a5fa' },
-  { name: 'Kaggle Python Coder Badge', issuer: 'Kaggle', color: '#fbbf24' },
-  { name: 'Kaggle Pandas Course', issuer: 'Kaggle', color: '#fb7185' },
-  { name: 'LeetCode 50 Days Badge — 2026', issuer: 'LeetCode', color: '#f97316' },
+  { name: 'Foundations: Data, Data, Everywhere', issuer: 'Coursera', color: '#a78bfa' },
+  { name: 'Building Web Applications in PHP', issuer: 'Coursera', color: '#f97316' },
+  { name: 'Java Class Library', issuer: 'Coursera', color: '#34d399' },
+  { name: 'Algorithmic Toolbox', issuer: 'Coursera', color: '#60a5fa' },
+  { name: 'Software Product Management', issuer: 'Coursera', color: '#fbbf24' },
+  { name: 'JavaScript Complete Guide', issuer: 'Udemy', color: '#fb7185' },
+  { name: 'Communication and Interpersonal Skills at Work', issuer: 'FutureLearn', color: '#a78bfa' },
+  { name: 'GirlScript Summer of Code 2026 — AI / Agents Track', issuer: 'GirlScript Foundation', color: '#f97316' },
+  { name: 'Smartly AI Track', issuer: 'Participation Certificate', color: '#34d399' },
+  { name: 'Kaggle Python Coder Badge', issuer: 'Kaggle', color: '#60a5fa' },
+  { name: 'Kaggle Pandas Course', issuer: 'Kaggle', color: '#fbbf24' },
+  { name: 'LeetCode 50 Days Badge', issuer: 'LeetCode', color: '#fb7185' },
+  { name: 'CyberKavach Community Day 2026', issuer: 'CyberKavach', color: '#a78bfa' },
 ];
 
 /* ═══════════════════ COMPONENT ═══════════════════ */
@@ -246,12 +247,13 @@ export default function Home() {
             Drashti <em>Patel</em>
           </h1>
           <div className="hero-typewriter">
-            <TypeAnimation sequence={['AI / Full-Stack Developer',2200,'Machine Learning Engineer',2200,'React & Next.js Builder',2200,'LangGraph Agent Developer',2200,'MERN Stack Engineer',2200]}
+            <TypeAnimation sequence={['AI & Full-Stack Developer',2200,'Machine Learning Engineer',2200,'React & Next.js Builder',2200,'LangGraph Agent Developer',2200,'MERN Stack Engineer',2200]}
               wrapper="span" speed={60} repeat={Infinity} />
           </div>
           <p className="hero-bio">
-            Computer Engineering student at <strong>CHARUSAT</strong> — building AI-powered systems,
-            deployed ML tools, and full-stack applications. 1st position Lifelong Learner award winner. IBM AI Internship graduate.
+            Computer Engineering student at <strong>CHARUSAT</strong>, building AI-powered systems,
+            deployed ML tools, and full-stack applications. Seeking opportunities in web development,
+            machine learning, and scalable backend design.
           </p>
           <div className="hero-tags">
             {['📍 Navsari, Gujarat','🎓 B.Tech CE · CHARUSAT · 2024–28','✉️ drashtiipatel2006@gmail.com'].map(t => (
@@ -415,7 +417,7 @@ export default function Home() {
           <div className="sec-header" style={{ marginBottom: 32 }}>
             <div className="sec-tag">Credentials</div>
             <h2 className="sec-title" style={{ fontSize: '2rem' }}>Certifications & <span>Badges</span></h2>
-            <p className="sec-sub" style={{ marginTop: 8 }}>Selected courses, certificates, and platform badges.</p>
+            <p className="sec-sub" style={{ marginTop: 8 }}>Professional certificates, courses, and platform badges.</p>
           </div>
           <div className="cert-grid">
             {CERTS.map(c => (
