@@ -6,12 +6,12 @@ import drashtiPhoto from '../assets/drashti.jpeg';
 /* ═══════════════════ DATA ═══════════════════ */
 
 const SKILLS_GROUPED = [
-  { category: 'Languages',        icon: '⚡', color: '#f59e0b', items: ['Python', 'JavaScript', 'TypeScript', 'C', 'C++', 'Java', 'PHP'] },
+  { category: 'Languages',        icon: '⚡', color: '#f59e0b', items: ['Python', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'SQL'] },
   { category: 'AI / ML',          icon: '🤖', color: '#e879f9', items: ['Artificial Intelligence', 'Generative AI', 'LLMs', 'LangGraph', 'Scikit-learn', 'KNN', 'RAG Systems', 'ChromaDB', 'Embeddings', 'Agentic AI', 'Responsible AI', 'Sustainability', 'UN SDGs', 'IBM watsonx.ai'] },
   { category: 'Web & Frameworks', icon: '🌐', color: '#34d399', items: ['React.js', 'React Native', 'Next.js', 'Node.js', 'Express.js', 'FastAPI', 'Streamlit', 'Expo', 'React Navigation', 'Vite', 'WebSockets', 'Tailwind CSS', 'tRPC'] },
   { category: 'Data & Visualization', icon: '📊', color: '#60a5fa', items: ['Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Plotly'] },
   { category: 'Databases',        icon: '🗄️', color: '#60a5fa', items: ['MongoDB', 'MySQL', 'Redis', 'SQLite', 'PostgreSQL'] },
-  { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'AWS'] },
+  { category: 'Tools & DevOps',   icon: '🔧', color: '#fb7185', items: ['Docker', 'Git', 'GitHub', 'Postman', 'AWS', 'System Design'] },
 ];
 
 const PROJECTS = [
@@ -124,6 +124,12 @@ const STATS = [
 
 const ACHIEVEMENTS = [
   {
+    icon: '🏅', color: '#60a5fa',
+    title: '2nd Rank — 10th Board in District',
+    org: 'A B School, Navsari · 2022',
+    desc: 'Secured 2nd rank in the district in the 10th board examination with 93.00%, along with distinction in Science and Mathematics.',
+  },
+  {
     icon: '🥇', color: '#fbbf24',
     title: '1st Position — Lifelong Learner Achievement',
     org: 'CSPIT, CHARUSAT — Computer Engineering Dept.',
@@ -165,7 +171,7 @@ const TIMELINE = [
   { year: '2024 – Present', icon: '🎓', color: '#34d399', title: 'B.Tech Computer Engineering', org: 'CHARUSAT — CSPIT, Changa', detail: 'SGPA: 7.43 (Sem 3) · Specialising in AI/ML & Full-Stack Development' },
   { year: 'Jul–Sep 2026',   icon: '🏢', color: '#e879f9', title: 'AI for Sustainability Internship', org: '1M1B · AICTE · IBM SkillsBuild', detail: 'Responsible AI · UN SDGs · Agentic AI · RAG Systems' },
   { year: '2025',           icon: '🥇', color: '#fbbf24', title: '1st Position — Lifelong Learner', org: 'CSPIT, CHARUSAT', detail: 'First place in CE department Lifelong Learner category' },
-  { year: '2022',           icon: '📚', color: '#60a5fa', title: '10th Board — 93.00%', org: 'A B School, Navsari', detail: 'Distinction in Science and Mathematics' },
+  { year: '2022',           icon: '📚', color: '#60a5fa', title: '10th Board — 93.00%', org: 'A B School, Navsari', detail: '2nd rank in the district · Distinction in Science and Mathematics' },
 ];
 
 const CERTS = [
